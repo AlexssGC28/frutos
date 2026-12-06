@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fdf6ee;
+  color: #4a3525;
+  padding: 24px;
+  text-align: center;
+}
+
+h1,
+h2 {
+  color: #7c4a21;
+  margin-bottom: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #4a3525;
+  border: 1px solid #d8cbb8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f4e8d8;
+}
+
+input,
+select {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #d8cbb8;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #4a3525;
+  text-align: center;
+}
+
+#caja-frutas,
+#caja-jugos,
+#carrito-arriba,
+#producto-elegido,
+#resultado {
+  background-color: #ffffff;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 16px 20px;
+  border: 1px solid #e6d8c5;
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+#resultado:empty {
+  display: none;
+}
+
+#caja-frutas > div,
+#caja-jugos > div {
+  display: inline-block;
+  margin: 12px;
+  padding: 12px;
+  border: 1px solid #efe4d6;
+  border-radius: 8px;
+  background-color: #fffdfa;
+}
+
+img {
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 6px;
+}

@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fdf6ee;
+  color: #4a3525;
+  padding: 28px 16px;
+}
+
+.contenedor {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  color: #7c4a21;
+  font-size: 28px;
+  margin-bottom: 22px;
+}
+
+.tarjeta-historia {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(74, 53, 37, 0.08);
+  border: 1px solid #efe4d6;
+  text-align: left;
+}
+
+.tarjeta-historia img {
+  display: block;
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.texto-historia p {
+  margin-bottom: 14px;
+  line-height: 1.65;
+  font-size: 15px;
+  color: #4a3525;
+}
+
+.texto-historia p:last-child {
+  margin-bottom: 0;
+}
+
+.boton-regresar {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 10px 24px;
+  background-color: #ffffff;
+  color: #4a3525;
+  text-decoration: none;
+  font-size: 14px;
+  border: 1px solid #d8cbb8;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px rgba(74, 53, 37, 0.06);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-regresar:hover {
+  background-color: #f4e8d8;
+  transform: translateY(-1px);
+}

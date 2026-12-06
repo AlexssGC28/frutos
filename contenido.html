@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Productos - Frutos del Sol</title>
+  <link rel="stylesheet" href="contenido.css" />
+</head>
+<body>
+  <h1>Productos - Frutos del Sol</h1>
+
+  <button type="button" onclick="mostrarFrutas()">Frutas del campo</button>
+  <button type="button" onclick="mostrarJugos()">Jugos y aguas</button>
+  <a href="carrito.html"><button type="button">Ir al carrito</button></a>
+
+  <div id="carrito-arriba">Carrito vacío</div>
+
+  <div id="caja-frutas" style="display: none;">
+    <h2>Elige tus frutas:</h2>
+
+    <div>
+      <img src="imagenes/apple.png" alt="Manzana roja" width="120" />
+      <br />
+      <span>Manzana roja ($35)</span>
+      <br />
+      <input type="number" id="cant-manzana" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Manzana roja', 35, 'cant-manzana')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/mango petacoon.webp" alt="Mango petacón" width="120" />
+      <br />
+      <span>Mango petacón ($40)</span>
+      <br />
+      <input type="number" id="cant-mango" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Mango petacón', 40, 'cant-mango')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/fresas frescas.avif" alt="Fresas frescas" width="120" />
+      <br />
+      <span>Fresas frescas ($50)</span>
+      <br />
+      <input type="number" id="cant-fresas" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Fresas frescas', 50, 'cant-fresas')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/platano.jpg" alt="Plátano tabasco" width="120" />
+      <br />
+      <span>Plátano tabasco ($25)</span>
+      <br />
+      <input type="number" id="cant-platano" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Plátano tabasco', 25, 'cant-platano')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/piña.webp" alt="Piña miel" width="120" />
+      <br />
+      <span>Piña miel ($45)</span>
+      <br />
+      <input type="number" id="cant-pina" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Piña miel', 45, 'cant-pina')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/sandia.png" alt="Sandía fresca" width="120" />
+      <br />
+      <span>Sandía fresca ($38)</span>
+      <br />
+      <input type="number" id="cant-sandia" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Sandía fresca', 38, 'cant-sandia')">Agregar</button>
+    </div>
+  </div>
+
+  <div id="caja-jugos" style="display: none;">
+    <h2>Elige tus jugos o aguas:</h2>
+
+    <div>
+      <img src="imagenes/jugo de naranja.jpg" alt="Jugo de naranja" width="120" />
+      <br />
+      <span>Jugo de naranja ($35)</span>
+      <br />
+      <input type="number" id="cant-naranja" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Jugo de naranja', 35, 'cant-naranja')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/agua de jamaica.jpg" alt="Agua de Jamaica" width="120" />
+      <br />
+      <span>Agua de Jamaica ($30)</span>
+      <br />
+      <input type="number" id="cant-jamaica" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Agua de Jamaica', 30, 'cant-jamaica')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/jugo de horchata.jpg" alt="Agua de horchata" width="120" />
+      <br />
+      <span>Agua de horchata ($32)</span>
+      <br />
+      <input type="number" id="cant-horchata" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Agua de horchata', 32, 'cant-horchata')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/jugo verde.avif" alt="Jugo verde" width="120" />
+      <br />
+      <span>Jugo verde ($40)</span>
+      <br />
+      <input type="number" id="cant-verde" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Jugo verde', 40, 'cant-verde')">Agregar</button>
+    </div>
+
+    <div>
+      <img src="imagenes/jugo de limon.png" alt="Agua de limón con chía" width="120" />
+      <br />
+      <span>Agua de limón con chía ($28)</span>
+      <br />
+      <input type="number" id="cant-limon" value="1" min="1" style="width: 55px;" />
+      <button type="button" onclick="agregarConCantidad('Agua de limón con chía', 28, 'cant-limon')">Agregar</button>
+    </div>
+  </div>
+
+  <script src="carrito.js"></script>
+  <a href="index.html"><button type="button">Regresar al menú</button></a>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frutos del Sol - Contacto</title>
+  <link rel="stylesheet" href="contacto.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Contacto</h1>
+
+    <section class="grid-contacto" aria-label="Información y formulario de contacto">
+      <div class="tarjeta">
+        <h2>Encuéntranos</h2>
+        <p><strong>Negocio:</strong> Frutos del Sol</p>
+        <p><strong>Horario:</strong> Lunes a domingo, 10:00 a. m. – 8:00 p. m.</p>
+        <p><strong>Teléfono / WhatsApp:</strong> +52 55 0000 0000</p>
+        <p><strong>Correo:</strong> contacto@frutosdelsol.ejemplo</p>
+        <p><strong>Ubicación:</strong> Tu dirección o zona local aquí</p>
+      </div>
+
+      <div class="tarjeta">
+        <h2>Escríbenos</h2>
+        <form class="formulario-contacto" action="#" method="post">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu duda o pedido..." required></textarea>
+
+          <button type="submit" class="btn-enviar">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+
+    <a href="index.html" class="boton-regresar">regresar al menu</a>
+  </main>
+</body>
+</html>
